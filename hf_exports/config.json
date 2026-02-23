@@ -1,0 +1,18 @@
+{
+  "model_name": "Cyborg-B144",
+  "model_id": "cyborg-b144",
+  "architecture": "efficientnet_b5",
+  "task": "vision-based malware family classification",
+  "num_classes": 5,
+  "image_size": 456,
+  "labels": {
+    "0": "adware",
+    "1": "ransomware",
+    "2": "spyware",
+    "3": "trojan",
+    "4": "worm"
+  },
+  "trained_on": "Malimg (paper dataset), regrouped 25 → 5 malware super-families",
+  "framework": "pytorch",
+  "license": "apache-2.0"
+}
