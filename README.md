@@ -166,6 +166,14 @@ Apache-2.0
 ### 👤 Author
 
  **Karthik Raj Panuganti**
+ 
+
+ **Author Info**:
+ 
+ Github : https://github.com/KARTHIK1749
+ 
+ Portfolio : https://karthikraj.vercel.app/
+ 
 
 Developed as part of an independent research initiative exploring **vision-based malware classification**.
 
